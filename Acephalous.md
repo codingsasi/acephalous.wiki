@@ -1,4 +1,3 @@
-# Acephalous
 An API first distribution and a responsive Angular Single Page App using Angular material.
 
 Acephalous provides an Angular front-end and an API first Drupal back-end. Routing has been made simpler here by using the same routes from Drupal rather than re-inventing the wheel. Routing takes place in the Routing component in the Angular Single Page App. 
