@@ -10,7 +10,7 @@ You,
 I wanted a similarly easy solution but for a Headless Drupal 8 application. An out of the box Headless Drupal application with a JavaScript front-end as well. This is what [Acephalous](https://github.com/codingsasi/acephalous) does.
 
 [Acephalous](https://github.com/codingsasi/acephalous) has two parts. An API first Drupal 8 distribution and an Angular (any JS framework can be used) front-end application. Let me paint you a picture and then I'll explain.  
-![Working of Acephalous](/sites/default/files/inline-images/Acephalous%20working.jpeg)
+![Working of Acephalous](https://abh.ai/sites/default/files/inline-images/Acephalous%20working.jpeg)
 
 There are still improvements that I am working on, but this is basically how it works:
 
